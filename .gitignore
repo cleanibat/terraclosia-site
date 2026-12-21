@@ -1,0 +1,6 @@
+dist/
+sources/
+__pycache__/
+.DS_Store
+src/contact.config.php
+.taste-skill/

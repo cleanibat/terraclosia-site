@@ -1,0 +1,17 @@
+name: Déploiement SSH (rsync)
+# À activer quand l'hébergement existe : créer les secrets SSH_HOST, SSH_PORT, SSH_USER, SSH_KEY, SSH_KNOWN_HOSTS,
+# SSH_TARGET_DIR (finit par /), puis ajouter « push: branches: [main] » sous « on: ».
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_KEY }}" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          echo "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          # contact.config.php vit seulement sur le serveur : ne jamais l'effacer
+          rsync -az --delete --exclude contact.config.php -e "ssh -i ~/.ssh/deploy_key -p ${{ secrets.SSH_PORT }}" dist/ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:${{ secrets.SSH_TARGET_DIR }}
