@@ -44,7 +44,7 @@ SERVICES = [
       titre='Béton désactivé à Saint-Dizier : cours et allées | Terraclosia',
       desc='Cours, allées et accès en béton désactivé à Saint-Dizier et alentours. Gravier apparent, sol antidérapant. Devis gratuit au 06 66 87 60 80.',
       h1='Cours et allées en <em>béton désactivé</em>', intro='L’aspect du gravier, la solidité du béton : un sol antidérapant qui ne se déplace pas sous les roues.',
-      hero='beton-allee', hero_pos='50% 90%', projet='Béton désactivé',
+      hero='k-allee', hero_pos='50% 75%', projet='Béton désactivé',
       points_h='Comment on obtient ce gravier apparent',
       points=[('Préparer', 'Nous mettons le sol à niveau et posons les coffrages.'),
               ('Couler', 'Le béton contient le gravier que vous avez choisi.'),
@@ -52,8 +52,8 @@ SERVICES = [
               ('Laisser sécher', 'Le gravier est visible, pris dans le béton.')],
       points_img='beton-macro', points_pos='50% 50%', points_alt='Graviers ronds pris dans le ciment',
       faq=['beton', 'entretien', 'voiture']),
- dict(slug='maconnerie', nom='Maçonnerie', court='Maçonnerie', icone='maconnerie', carte='mur-pierre', pos='20% 50%',
-      alt='Mur en pierre éclairé par le soleil', carte_txt='Murs, murets, seuils, piliers et petits ouvrages extérieurs sur mesure.',
+ dict(slug='maconnerie', nom='Maçonnerie', court='Maçonnerie', icone='maconnerie', carte='k-parpaings', pos='55% 62%',
+      alt='Pose d’un parpaing au cordeau, truelle à la main', carte_txt='Murs, murets, seuils, piliers et petits ouvrages extérieurs sur mesure.',
       titre='Maçonnerie extérieure à Saint-Dizier | Terraclosia',
       desc='Murs, murets, piliers, seuils et petits ouvrages de maçonnerie extérieure à Saint-Dizier et alentours. Devis gratuit au 06 66 87 60 80.',
       h1='<em>Maçonnerie</em> extérieure', intro='Murs, murets, piliers et seuils : la partie solide de vos extérieurs, faite aux dimensions de votre terrain.',
@@ -63,7 +63,7 @@ SERVICES = [
               ('Les fondations', 'Elles dépendent de la hauteur du mur et de la nature du sol.'),
               ('L’aspect', 'Pierre, brique ou enduit, en accord avec la maison.'),
               ('Le dessus du mur', 'Une couvertine ou un chaperon évite que l’eau entre dans la maçonnerie.')],
-      points_img='mur-limite', points_pos='30% 80%', points_alt='Mur de clôture en pierre le long d’un terrain',
+      points_img='k-briques', points_pos='45% 50%', points_alt='Mur en briques en cours de montage',
       faq=['muret', 'mairie', 'devis']),
 ]
 
@@ -75,7 +75,7 @@ CLOTURES = [
 ]
 
 OUVRAGES = [('muret', 'Murets', 'Muret en pierre avec couvertine', '40% 90%'), ('pilier', 'Piliers', 'Pilier d’entrée habillé de pierre claire', '20% 40%'),
-            ('mur-briques', 'Murs', 'Pose de briques au mortier', '55% 55%')]
+            ('k-parpaings', 'Murs', 'Pose d’un parpaing au cordeau, truelle à la main', '58% 60%')]
 
 FAQ = {
  'devis': ('Le devis est-il gratuit ?', 'Oui. Décrivez votre projet par téléphone ou avec le formulaire, puis nous voyons ensemble ce qu’il faut mesurer sur place.'),
@@ -100,8 +100,5 @@ CREDITS = [
  ('Cour pavée grise', 'Thomas P', 'Pexels', 'https://www.pexels.com/photo/24524484/'),
  ('Béton désactivé, gros plan', 'Monstera Production', 'Pexels', 'https://www.pexels.com/photo/7794421/'),
  ('Muret en pierre', 'Karen F', 'Pexels', 'https://www.pexels.com/photo/38297062/'),
- ('Mur en pierre le long d’un terrain', 'Lana Kravchenko', 'Pexels', 'https://www.pexels.com/photo/31300147/'),
- ('Pose de briques', 'Gowtham AGM', 'Pexels', 'https://www.pexels.com/photo/19688828/'),
  ('Mur en pierre', '高 长华', 'Pexels', 'https://www.pexels.com/photo/38137355/'),
- ('Allée en béton désactivé (recadrée, retouchée)', 'Deccon Concrete Restoration', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Exposed_Aggregate_Sealing_in_Macomb,_MI.jpg'),
 ]

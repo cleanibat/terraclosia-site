@@ -1,7 +1,17 @@
 # Sources des photos
 
-Téléchargées le 21/12/2026. Licence Pexels : usage commercial gratuit, sans mention obligatoire (https://www.pexels.com/license/).
-La photo Wikimedia est en CC BY-SA 4.0 : la mention de l'auteur et de la licence est obligatoire, elle est dans les mentions légales. À retirer si la photo est remplacée.
+## Photos fournies par Kevin
+Envoyées sur WhatsApp le 23/12/2026, mises en ligne le 28/12/2026. Elles sont **probablement générées par IA** : à remplacer par de vraies photos de chantiers dès que possible. Pas de légende, pas de « nos chantiers », pas de ville, et la section « Nos réalisations » reste masquée. Originaux dans `sources/photos/` (copiés de `kevin-jochim/photos-kevin/`).
+
+| Original | Fichiers dans assets/img | Où |
+|---|---|---|
+| kevin-1.jpg | k-parpaings | carte Maçonnerie (accueil et pages des autres prestations), bloc « Murs » de la page maçonnerie |
+| kevin-2.jpg | k-terrasse | page béton désactivé, bloc « Pour la cour, l’allée et les accès » |
+| kevin-3.jpg | k-briques (recadrée sur le mur) | page maçonnerie, bloc « Ce qui se décide avec vous » |
+| kevin-4.jpg | k-allee | accueil (bloc béton désactivé), haut de la page béton désactivé, page cours (bloc béton désactivé) |
+
+## Photos libres de droits
+Téléchargées le 21/12/2026. Licence Pexels : usage commercial gratuit, sans mention obligatoire (https://www.pexels.com/license/). Les auteurs sont crédités dans les mentions légales.
 
 | Photo | Fichiers dans assets/img | Auteur | Licence | Lien |
 |---|---|---|---|---|
@@ -14,9 +24,6 @@ La photo Wikimedia est en CC BY-SA 4.0 : la mention de l'auteur et de la licence
 | Cour pavée grise | cour-paves | Thomas P | Pexels | https://www.pexels.com/photo/24524484/ |
 | Béton désactivé, gros plan | beton-macro | Monstera Production | Pexels | https://www.pexels.com/photo/7794421/ |
 | Muret en pierre | muret | Karen F | Pexels | https://www.pexels.com/photo/38297062/ |
-| Mur en pierre le long d’un terrain | mur-limite | Lana Kravchenko | Pexels | https://www.pexels.com/photo/31300147/ |
-| Pose de briques | mur-briques | Gowtham AGM | Pexels | https://www.pexels.com/photo/19688828/ |
 | Mur en pierre | mur-pierre | 高 长华 | Pexels | https://www.pexels.com/photo/38137355/ |
-| Allée en béton désactivé (recadrée, retouchée) | beton-allee, beton-grain | Deccon Concrete Restoration | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Exposed_Aggregate_Sealing_in_Macomb,_MI.jpg |
 
-Béton désactivé vérifié : sur le gros plan, les graviers sont pris dans le ciment (ce n'est pas du gravier en vrac) ; l'allée vient d'une entreprise spécialisée en « exposed aggregate », le nom anglais du béton désactivé. Elle est recadrée pour ne garder que la partie terminée, et le numéro de la maison est flouté.
+La photo Wikimedia en CC BY-SA (allée en béton désactivé) et les photos Pexels 19688828 (briques) et 31300147 (mur en pierre) ne servent plus depuis le 28/12/2026 : retirées du site et des mentions légales.

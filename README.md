@@ -17,7 +17,7 @@ Accueil, `/pose-de-clotures/`, `/amenagement-de-cours/`, `/beton-desactive/`, `/
 
 ## Reste à confirmer
 1. **Zone** : la carte et la liste des communes sont provisoires, environ 25 km autour de Perthes et Saint-Dizier (Haute-Marne, Marne, Meuse). Changer `RAYON_KM` dans `tools/carte.py` et `COMMUNES` dans `src/data.py`.
-2. **Photos de ses chantiers** : la section « Nos réalisations » est prête mais absente du site. Remplir `REALISATIONS` dans `src/data.py` : la section et le lien du menu apparaissent. Remplacer ensuite les photos d'illustration.
+2. **Photos de ses chantiers** : 4 images fournies par Kevin sur WhatsApp le 23/12/2026 sont en ligne depuis le 28/12 (béton désactivé, maçonnerie ; détail dans `SOURCES-PHOTOS.md`). Elles sont probablement générées par IA : à remplacer par de vraies photos de chantiers. Elles ne sont donc pas dans `REALISATIONS`, et la section « Nos réalisations » reste masquée tant qu'il n'y a pas de vraies photos. Remplir alors `REALISATIONS` dans `src/data.py` : la section et le lien du menu apparaissent.
 3. **Types de clôture** : rigide, occultante, ajourée, pleine (repris de la maquette). Autres types à ajouter ?
 4. **Cours** : quels revêtements pose-t-il en plus du béton désactivé ? Le site reste général, mais deux photos montrent des pavés.
 5. **Déroulement** : visite sur place, puis devis écrit et gratuit. À valider.

@@ -22,22 +22,22 @@ MAP = {
   'cour-paves':      ('24524484', (.0, .22, 1, 1), .85, 1.06),
   'entree-piliers':  ('8134821',  (0, .10, 1, 1), .82, 1.05),
   'pilier':          ('8134821',  (0, .12, .36, 1), .82, 1.05),
-  'beton-allee':     ('wm-allee', (0, .02, 1, .635), .88, 1.03),
-  'beton-grain':     ('wm-allee', (.02, .72, .62, 1), .90, 1.02),
+  # Photos fournies par Kevin (23/12/2026), sans étalonnage ni agrandissement
+  'k-allee':         ('kevin-4',  (0, 0, 1, 1), 1, 1),
+  'k-terrasse':      ('kevin-2',  (0, 0, 1, 1), 1, 1),
+  'k-parpaings':     ('kevin-1',  (0, 0, 1, 1), 1, 1),
+  'k-briques':       ('kevin-3',  (.40, 0, 1, 1), 1, 1),
   'beton-macro':     ('7794421',  (0, 0, 1, 1), 1.0, 1.04),
   'mur-pierre':      ('38137355', (0, 0, 1, 1), .85, 1.0),
-  'mur-limite':      ('31300147', (0, .12, 1, 1), .78, 1.0),
   'muret':           ('38297062', (0, .30, 1, 1), .78, 1.0),
-  'mur-briques':     ('19688828', (0, 0, 1, 1), .74, 1.0),
 }
 def one(kv):
     n, (s, c, sat, warm) = kv
     im = ImageOps.exif_transpose(Image.open(f'{SRC}/{s}.jpg')).convert('RGB'); w, h = im.size
-    if s == 'wm-allee':   # numéro de maison adouci
-        b = (int(.505*w), int(.258*h), int(.528*w), int(.278*h)); im.paste(im.crop(b).filter(ImageFilter.GaussianBlur(14)), b)
     im = im.crop((int(c[0]*w), int(c[1]*h), int(c[2]*w), int(c[3]*h)))
-    im = ImageEnhance.Color(im).enhance(sat)
-    r, g, b = im.split(); im = Image.merge('RGB', (r.point(lambda v: min(255, int(v*(1+(warm-1)*.6)))), g, b.point(lambda v: int(v*(2-warm)))))
+    if (sat, warm) != (1, 1):
+        im = ImageEnhance.Color(im).enhance(sat)
+        r, g, b = im.split(); im = Image.merge('RGB', (r.point(lambda v: min(255, int(v*(1+(warm-1)*.6)))), g, b.point(lambda v: int(v*(2-warm)))))
     ws = [x for x in W if x < im.width*1.02] or [im.width]
     if im.width < 2000 and im.width - ws[-1] > 150: ws.append(im.width)
     for x in ws: im.resize((x, round(im.height*x/im.width)), Image.LANCZOS).save(f'{OUT}/{n}-{x}.webp', quality=76, method=5)
